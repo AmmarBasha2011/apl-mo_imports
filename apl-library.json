@@ -1,0 +1,20 @@
+{
+  "name": "mo_imports",
+  "package": "mo-imports",
+  "version": "1.0.0",
+  "title": "مكتبة mo_imports — مكتبة mo_imports للغة APL للغة APL",
+  "description": "مكتبة mo_imports للغة APL. كلمات عربية للغة APL تلف حزمة mo_imports.",
+  "entry": "mo_imports_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mo-imports"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mo_imports"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mo_imports"
+}
